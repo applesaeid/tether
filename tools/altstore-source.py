@@ -57,7 +57,7 @@ def make(a):
         "apps": [{
             "name": info.get("CFBundleDisplayName") or info.get("CFBundleName", "Tether"),
             "bundleIdentifier": info["CFBundleIdentifier"],
-            "developerName": "The Tether authors",
+            "developerName": "applesaeid",
             "subtitle": "Calls, texts and contacts of your Android phone",
             "localizedDescription": (
                 "Tether puts an Android phone's calls, SMS, contacts and call history on your iPhone over an end-to-end "
@@ -156,6 +156,7 @@ def selftest(_):
         main()
         s = json.load(open(out))
         v = s["apps"][0]["versions"][0]
+        assert s["apps"][0]["developerName"] == "applesaeid"
         assert v["buildVersion"] == "9080799" and v["size"] > 0 and v["minOSVersion"] == "16.0", v
         assert s["apps"][0]["appPermissions"]["privacy"] == {"NSBluetoothAlwaysUsageDescription": "Bluetooth"}
         bad = json.loads(json.dumps(s)); bad["apps"][0]["versions"][0]["size"] = "big"
