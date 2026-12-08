@@ -254,6 +254,10 @@ struct LinkView: View {
                 #if DEBUG
                 DeveloperSection()
                 #endif
+                Section("About Hamtacell") {
+                    LabeledContent("Developer", value: "applesaeid")
+                        .accessibilityIdentifier("about.developer")
+                }
             }
             .accessibilityIdentifier("link.list")
             #if DEBUG

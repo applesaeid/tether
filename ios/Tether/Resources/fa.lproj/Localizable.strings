@@ -377,6 +377,10 @@
 "Mark each check that worked in your call." = "هر موردی را که در تماس آزمایشی کار کرد علامت بزنید.";
 "Clear test results" = "پاک کردن نتیجهٔ آزمایش";
 
+/* About */
+"About Hamtacell" = "دربارهٔ Hamtacell";
+"Developer" = "سازنده";
+
 /* Link › Calls › SIM for calls (#81) */
 "Calls" = "تماس‌ها";
 "SIM for calls" = "سیم‌کارت تماس‌ها";

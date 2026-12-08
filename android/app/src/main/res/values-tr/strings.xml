@@ -290,6 +290,8 @@
     <string name="ui_encryption">Şifreleme</string>
     <string name="ui_end_to_end">uçtan uca</string>
     <string name="ui_settings">Ayarlar</string>
+    <string name="ui_about">Hamtacell hakkında</string>
+    <string name="ui_developer">Geliştirici</string>
     <string name="ui_call_screen">Arama ekranını bu telefonda göster</string>
     <string name="ui_call_screen_sub">Arama çalarken veya iPhone\'dayken. Yanıtla ve Reddet içeren arama bildirimi her durumda kalır.</string>
     <string name="ui_updates">Güncellemeler</string>

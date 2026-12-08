@@ -47,21 +47,21 @@ def make(a):
         "minOSVersion": info.get("MinimumOSVersion", "16.0"),
     }
     source = {
-        "name": "Tether",
+        "name": "Hamtacell",
         "identifier": "app.tether.source",
         "subtitle": "Your Android phone's calls and texts on your iPhone",
-        "description": "The iPhone app of Tether. It needs the Tether app on an Android phone that holds the SIM cards.",
+        "description": "The iPhone app of Hamtacell. It needs the Hamtacell app on an Android phone that holds the SIM cards.",
         "iconURL": f"{RAW}/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
         "website": REPO,
         "tintColor": "#1E88E5",
         "apps": [{
-            "name": info.get("CFBundleDisplayName") or info.get("CFBundleName", "Tether"),
+            "name": info.get("CFBundleDisplayName") or info.get("CFBundleName", "Hamtacell"),
             "bundleIdentifier": info["CFBundleIdentifier"],
             "developerName": "applesaeid",
             "subtitle": "Calls, texts and contacts of your Android phone",
             "localizedDescription": (
-                "Tether puts an Android phone's calls, SMS, contacts and call history on your iPhone over an end-to-end "
-                "encrypted Bluetooth link, with no server and no account. Install the Tether app on the Android phone "
+                "Hamtacell puts an Android phone's calls, SMS, contacts and call history on your iPhone over an end-to-end "
+                "encrypted Bluetooth link, with no server and no account. Install the Hamtacell app on the Android phone "
                 "with the SIM cards first, then pair with its QR code. Guide: " + REPO + "/blob/main/docs/INSTALL.md"),
             "iconURL": f"{RAW}/ios/Tether/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
             "tintColor": "#1E88E5",
@@ -145,7 +145,7 @@ def selftest(_):
         with zipfile.ZipFile(ipa, "w") as z:
             z.writestr("Payload/Tether.app/Info.plist", plistlib.dumps({
                 "CFBundleIdentifier": "com.example.tether", "CFBundleShortVersionString": "9.8.7",
-                "CFBundleVersion": "9080799", "MinimumOSVersion": "16.0", "CFBundleDisplayName": "Cellular",
+                "CFBundleVersion": "9080799", "MinimumOSVersion": "16.0", "CFBundleDisplayName": "Hamtacell",
                 "NSBluetoothAlwaysUsageDescription": "Bluetooth"}))
             z.writestr("Payload/Tether.app/AppIcon60x60@2x.png", b"png")
         notes = os.path.join(d, "n.txt")
@@ -156,6 +156,7 @@ def selftest(_):
         main()
         s = json.load(open(out))
         v = s["apps"][0]["versions"][0]
+        assert s["name"] == "Hamtacell" and s["apps"][0]["name"] == "Hamtacell"
         assert s["apps"][0]["developerName"] == "applesaeid"
         assert v["buildVersion"] == "9080799" and v["size"] > 0 and v["minOSVersion"] == "16.0", v
         assert s["apps"][0]["appPermissions"]["privacy"] == {"NSBluetoothAlwaysUsageDescription": "Bluetooth"}

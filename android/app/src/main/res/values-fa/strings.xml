@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">تتر</string>
-    <string name="dialer_label">تلفن تتر</string>
+    <string name="app_name">Hamtacell</string>
+    <string name="dialer_label">تلفن Hamtacell</string>
     <string name="channel_link">اتصال</string>
     <string name="channel_calls">تماس‌ها</string>
     <string name="channel_setup">راه‌اندازی</string>
@@ -299,6 +299,8 @@
     <string name="ui_encryption">رمزنگاری</string>
     <string name="ui_end_to_end">سرتاسری</string>
     <string name="ui_settings">تنظیمات</string>
+    <string name="ui_about">دربارهٔ Hamtacell</string>
+    <string name="ui_developer">سازنده</string>
     <string name="ui_call_screen">نمایش صفحهٔ تماس روی این گوشی</string>
     <string name="ui_call_screen_sub">وقتی تماس زنگ می‌خورد یا روی آیفون است. اعلان تماس، با «پاسخ» و «رد»، در هر حال می‌ماند.</string>
     <string name="ui_updates">به‌روزرسانی</string>

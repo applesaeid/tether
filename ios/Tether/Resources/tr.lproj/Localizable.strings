@@ -346,6 +346,10 @@
 "Mark each check that worked in your call." = "Aramanızda çalışan her maddeyi işaretleyin.";
 "Clear test results" = "Test sonuçlarını temizle";
 
+/* About */
+"About Hamtacell" = "Hamtacell hakkında";
+"Developer" = "Geliştirici";
+
 /* Link › Calls › SIM for calls (#81) */
 "Calls" = "Aramalar";
 "SIM for calls" = "Aramalar için SIM";

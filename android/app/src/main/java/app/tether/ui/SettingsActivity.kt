@@ -52,6 +52,10 @@ class SettingsActivity : Screen() {
             r.addView(radio(tag == current), 0, LinearLayout.LayoutParams(-2, -2).apply { marginEnd = dp(8); gravity = Gravity.CENTER_VERTICAL })
         }
 
+        val about = card()
+        header(about, getString(R.string.ui_about))
+        row(about, null, Tone.NEUTRAL, getString(R.string.ui_developer), "applesaeid")
+
         githubFooter()
     }
 
